@@ -2,7 +2,7 @@
 
 Türkçe belge OCR'ı için sayfa düzeyinde bir benchmark. Bir modelin sayfayı **ne kadar doğru okuduğunu** ve çıktının **elle düzeltmeye ne kadar az ihtiyaç duyduğunu** ölçer.
 
-- **488 sayfa · 368 belge · 10 kategori · 18 model.**
+- **488 sayfa · 368 belge · 10 kategori · 19 model.**
 - **Türkçe'ye özgü hatalar ayrıca sınanır:** Türkçe karakter (ı/i, ş/s, İ/I), şapkalı harf, ondalık virgül, olumsuzluk eki.
 - **Gösterim farkı ceza almaz, okuma hatası alır.** Markdown/HTML/LaTeX yazımı, `$O_2$` / `O₂`, kalın, tırnak türü ve boşluk aynı sayılır.
 - **Ana skor: TOB-Skor = (Metin_TR + Tablo + Formül) / 3.** Tablo TEDS, formül CDM ile, OmniDocBench'teki gibi ölçülür. Metin bileşeni Türkçe ağırlıklıdır.
@@ -22,20 +22,22 @@ Puanlama kuralları **v1.0** olarak dondurulmuştur (2026-11-11). Bütün kurall
 | 5 | DeepSeek-v4.1-flash | **89,2** | 86,4–91,3 | 82,9 | 87,6 | 97,1 | 52,6 | 32,7 |
 | 6 | Mistral Large 4 | **86,4** | 84,2–88,0 | 71,6 | 91,4 | 96,2 | 19,3 | 62,6 |
 | 7 | MiMo-v2.6-pro | **84,7** | 82,6–86,7 | 69,3 | 86,2 | 98,7 | 24,5 | 57,9 |
-| 8 | Qwen3.5-9B | **83,9** | 81,1–86,4 | 69,5 | 85,1 | 97,1 | 19,7 | 54,6 |
-| 9 | dots.ocr | **82,2** | 76,8–86,8 | 75,3 | 80,9 | 90,2 | 42,8 | 42,2 |
-| 10 | OngunOCR | **81,2** | 78,5–83,9 | 78,3 | 69,3 | 96,1 | 44,5 | 39,3 |
-| 11 | Nemotron 3.5 Super VL | **72,2** | 68,3–75,4 | 38,7 | 85,4 | 92,4 | 3,7 | 81,9 |
-| 12 | PaddleOCR-VL-1.6 | **71,3** | 68,5–73,9 | 44,8 | 73,6 | 95,6 | 3,9 | 74,4 |
-| 13 | MiniMax M3.1 Flash | **65,4** | 61,4–68,7 | 37,5 | 79,5 | 79,1 | 6,6 | 85,0 |
-| 14 | DeepSeek-OCR-2 | **64,5** | 60,7–68,1 | 55,2 | 53,7 | 84,8 | 15,0 | 71,4 |
-| 15 | GLM-OCR | **59,9** | 56,7–63,8 | 29,3 | 56,1 | 94,2 | 1,3 | 73,9 |
-| 16 | Qwen3-VL-30B | **53,8** | 47,4–60,5 | 52,7 | 49,0 | 59,7 | 11,8 | 61,4 |
-| 17 | Qwen3.5-2B | **51,0** | 45,4–56,1 | 36,7 | 50,7 | 65,6 | 1,6 | 85,6 |
-| 18 | Indra OCR | **49,4** | 45,2–53,8 | 55,6 | 53,8 | 38,9 | 14,3 | 64,3 |
+| 8 | Chandra 2 | **84,1** | — | 73,8 | 81,2 | 97,2 | 24,5 | 46,0 |
+| 9 | Qwen3.5-9B | **83,9** | 81,1–86,4 | 69,5 | 85,1 | 97,1 | 19,7 | 54,6 |
+| 10 | dots.ocr | **82,2** | 76,8–86,8 | 75,3 | 80,9 | 90,2 | 42,8 | 42,2 |
+| 11 | OngunOCR | **81,2** | 78,5–83,9 | 78,3 | 69,3 | 96,1 | 44,5 | 39,3 |
+| 12 | Nemotron 3.5 Super VL | **72,2** | 68,3–75,4 | 38,7 | 85,4 | 92,4 | 3,7 | 81,9 |
+| 13 | PaddleOCR-VL-1.6 | **71,3** | 68,5–73,9 | 44,8 | 73,6 | 95,6 | 3,9 | 74,4 |
+| 14 | MiniMax M3.1 Flash | **65,4** | 61,4–68,7 | 37,5 | 79,5 | 79,1 | 6,6 | 85,0 |
+| 15 | DeepSeek-OCR-2 | **64,5** | 60,7–68,1 | 55,2 | 53,7 | 84,8 | 15,0 | 71,4 |
+| 16 | GLM-OCR | **59,9** | 56,7–63,8 | 29,3 | 56,1 | 94,2 | 1,3 | 73,9 |
+| 17 | Qwen3-VL-30B | **53,8** | 47,4–60,5 | 52,7 | 49,0 | 59,7 | 11,8 | 61,4 |
+| 18 | Qwen3.5-2B | **51,0** | 45,4–56,1 | 36,7 | 50,7 | 65,6 | 1,6 | 85,6 |
+| 19 | Indra OCR | **49,4** | 45,2–53,8 | 55,6 | 53,8 | 38,9 | 14,3 | 64,3 |
 
 - **Temiz sayfa:** kritik hatası yok ve 100 kelimede en fazla 1 orta hata. **Güvenilmez sayfa:** en az 1 kritik hata. İkisi de ana skora girmez.
 - **Komşu sıralar çoğu zaman ayrışmaz.** Güven aralıkları örtüşen modeller için "daha iyi" denmemelidir; örneğin Gemma ile Qwen3.8, MoganOCR-TR ile DeepSeek-v4.1-flash.
+- **Chandra 2'nin güven aralığı yok (—):** depodaki araçlarla hesaplanamadı.
 - **Bileşenleri ayrı okuyun.** Formül bileşeni çoğu modelde tavana yakındır; modelleri en çok Metin_TR ayırır.
 
 Metin bileşeninin test aileleri (%):
@@ -49,6 +51,7 @@ Metin bileşeninin test aileleri (%):
 | DeepSeek-v4.1-flash | 91,3 | 75,3 | 86,7 | 93,4 | 95,1 | 89,8 | 97,4 |
 | Mistral Large 4 | 88,8 | 57,7 | 78,1 | 89,4 | 97,0 | 90,6 | 97,1 |
 | MiMo-v2.6-pro | 84,5 | 56,9 | 75,4 | 86,4 | 92,0 | 84,3 | 94,5 |
+| Chandra 2 | 87,0 | 62,7 | 79,4 | 89,0 | 93,6 | 86,0 | 96,5 |
 | Qwen3.5-9B | 81,6 | 59,2 | 76,6 | 87,3 | 95,0 | 67,4 | 97,6 |
 | dots.ocr | 85,7 | 66,3 | 82,0 | 92,8 | 89,7 | 78,2 | 93,3 |
 | OngunOCR | 89,0 | 68,8 | 85,7 | 93,8 | 95,1 | 81,3 | 98,4 |
@@ -85,7 +88,7 @@ Sayfa görüntüleri ve doğru metinler Hugging Face'tedir: [moganai/TurkishOCR-
 | `veri/sayfalar.jsonl` | Sayfa listesi: id, kategori, belge, başlık, kaynak, lisans, url |
 | `testler/` | Doğru metinden üretilmiş birim testler (`testler.jsonl`, 115.116 test), KaTeX ve CDM önbellekleri |
 | `kod/` | Test üretici, puanlayıcı, ana skor, CDM (`cdm/`), regresyon testleri, sonuç sitesi üreticisi, modellere verilen istem (`istem.txt`) |
-| `model_ciktilari/<model>/<kategori>/<id>.md` | 18 modelin çıktıları; `kayit.jsonl` bitiş nedenini (stop/length) tutar |
+| `model_ciktilari/<model>/<kategori>/<id>.md` | 19 modelin çıktıları; `kayit.jsonl` bitiş nedenini (stop/length) tutar |
 | `sonuclar/` | `rapor_v3.md` ve `tob_v3.json` (ana skor), `tob_v3_sayfa.jsonl`, `tob_v3_formul.jsonl`, `ozet.json`, `rapor.md` (ek ölçüler), model başına sayfa ve test düzeyi sonuçlar |
 
 ## Puanlama (özet)
@@ -121,7 +124,7 @@ python tob_v3.py
 python site_uret.py --sonuc ../sonuclar --testler ../testler --cikti ../sonuclar/site/index.html --yerel
 ```
 
-Bu komutlar depodaki sonuçları birebir yeniden üretir. Paketle gelen 18 modelin CDM sonuçları `testler/cdm_onbellek.json`'dadır; yeniden üretmek için TeX gerekmez.
+Bu komutlar depodaki sonuçları birebir yeniden üretir. Paketle gelen 19 modelin CDM sonuçları `testler/cdm_onbellek.json`'dadır; yeniden üretmek için TeX gerekmez.
 
 Testleri doğru metinden yeniden üretmek isteğe bağlıdır (`testler/` hazır gelir):
 
@@ -153,6 +156,7 @@ Ayrıntı ve bilinen sınırlar `PUANLAMA.md` bölüm 8'dedir.
 ## Çalıştırma notları
 
 - Genel modeller `kod/istem.txt` istemiyle; dots.ocr, PaddleOCR-VL, GLM-OCR, Indra OCR ve OngunOCR kendi sabit hatlarıyla çalıştırıldı.
+- Chandra 2 (`datalab-to/chandra-ocr-2`) kendi istemcisi chandra-ocr 0.3.0 ile (vLLM, `--method vllm`) çalıştırıldı. İstemci bitiş nedenini vermediği için `kayit.jsonl` yok.
 - MoganOCR-TR, görüntü üst sınırı 4.194.304 piksel (Hugging Face'teki işlemci ayarı) ile çalıştırıldı.
 - MiniMax 10, GLM-OCR 2, Indra OCR 1 sayfada çıktı vermedi. Bu sayfalar o model için kapıya takılmış sayıldı.
 
